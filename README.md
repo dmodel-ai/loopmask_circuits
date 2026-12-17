@@ -1,6 +1,6 @@
 # LoopMask
 
-Blog post: [LINK]
+Blog post: https://dmodel.ai/loopmask/
 
 Code for the LoopMask algorithm from the blog post *LoopMask: Frontier Agents Find a Better Algorithm for Circuit
 Discovery*.
